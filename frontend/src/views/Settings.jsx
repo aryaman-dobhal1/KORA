@@ -102,6 +102,7 @@ export default function Settings() {
           <div><dt>Similarity floor</dt><dd className="num">{PIPELINE.threshold}</dd></div>
           <div><dt>File types</dt><dd>PDF, DOCX (with OCR for scanned pages)</dd></div>
           <div><dt>Vector store</dt><dd>PostgreSQL with pgvector</dd></div>
+          <div><dt>Search</dt><dd>Meaning (pgvector cosine) and keywords (PostgreSQL full-text), merged by rank; questions about a whole text read up to 14 passages in order</dd></div>
           <div><dt>Grounded responses</dt><dd>Always on: answers use only reference facts, your remembered name and retrieved passages, and say “{PIPELINE.refusal}” otherwise</dd></div>
           <div><dt>Chunk strategy</dt><dd className="num">{PIPELINE.chunkSize} / {PIPELINE.chunkOverlap}, sentence-aware</dd></div>
           <div><dt>Failed ingestion</dt><dd>Checkpoint after every page or section; Retry resumes from it</dd></div>
